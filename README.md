@@ -691,23 +691,24 @@ Additional screenshots can be added below.
 
 ### Dashboard
 
-_Add dashboard screenshot here._
+<img width="947" height="410" alt="Screenshot 2026-12-20 183649" src="https://github.com/user-attachments/assets/ba46cf9c-4c17-449a-a575-dee8e04da8d4" />
+
 
 ### Weekly Import
 
-_Add import page screenshot here._
+<img width="936" height="401" alt="Screenshot 2026-12-20 183739" src="https://github.com/user-attachments/assets/ffe5bf5f-59d8-42d0-a713-c46dce74910d" />
 
-### Issues Explorer
 
-_Add issues explorer screenshot here._
 
 ### Issue Details
 
-_Add issue details screenshot here._
+<img width="948" height="404" alt="Screenshot 2026-12-20 183718" src="https://github.com/user-attachments/assets/5d98dd1a-575f-407d-bdd2-42dc4947696d" />
 
 ### Import History
 
-_Add import history screenshot here._
+<img width="947" height="398" alt="Screenshot 2026-12-20 183701" src="https://github.com/user-attachments/assets/4deda28e-7edd-41e9-b80f-a2141189b5b6" />
+
+
 
 Recording instructions: [`docs/SCREEN_RECORDING_GUIDE.md`](./docs/SCREEN_RECORDING_GUIDE.md)
 
