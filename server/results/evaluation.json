@@ -1,0 +1,19 @@
+{
+  "reports": 500,
+  "groundTruthIssues": 37,
+  "predictedIssues": 38,
+  "tp": 6920,
+  "fp": 0,
+  "fn": 2,
+  "pairwisePrecision": 1,
+  "pairwiseRecall": 0.999711066165848,
+  "pairwiseF1": 0.9998555122092184,
+  "falseMergePairs": 0,
+  "falseSplitPairs": 2,
+  "falseMergeExamples": [],
+  "falseSplitExamples": [
+    "r_e7f2b30c + r_d04367ac (issue-37)",
+    "r_d04367ac + r_6f2d23f3 (issue-37)"
+  ],
+  "invalid": 0
+}
