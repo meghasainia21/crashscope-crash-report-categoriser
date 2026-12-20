@@ -755,19 +755,7 @@ The final implementation and its behaviour should be evaluated through the submi
 - The application should be evaluated on unseen datasets to assess generalisation.
 - Performance at substantially larger scale requires additional profiling and optimisation.
 
----
 
-## 19. Repository Information
-
-**Project Name:** CrashScope — Crash Report Categoriser
-
-**Assignment:** Inito SDE Intern Assignment
-
-**Repository:** https://github.com/meghasainia21/crashscope-crash-report-categoriser
-
-**License:** MIT (see [`LICENSE`](./LICENSE)).
-
----
 
 ## 20. Final Note
 
