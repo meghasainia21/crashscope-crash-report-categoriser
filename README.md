@@ -14,6 +14,44 @@
 
 ---
 
+## Screenshots and Demonstration
+
+The application can be demonstrated using the following workflow:
+
+1. Open the dashboard.
+2. Import the first weekly report file.
+3. Display the resulting issues and statuses.
+4. Import the second weekly report file without resetting.
+5. Display updated statuses and statistics.
+6. Open an individual issue.
+7. Inspect its associated reports and stack trace.
+8. Show import history.
+
+Additional screenshots can be added below.
+
+### Dashboard
+
+<img width="947" height="410" alt="Screenshot 2026-12-20 183649" src="https://github.com/user-attachments/assets/ba46cf9c-4c17-449a-a575-dee8e04da8d4" />
+
+
+### Weekly Import
+
+<img width="936" height="401" alt="Screenshot 2026-12-20 183739" src="https://github.com/user-attachments/assets/ffe5bf5f-59d8-42d0-a713-c46dce74910d" />
+
+
+
+### Issue Details
+
+<img width="948" height="404" alt="Screenshot 2026-12-20 183718" src="https://github.com/user-attachments/assets/5d98dd1a-575f-407d-bdd2-42dc4947696d" />
+
+### Import History
+
+<img width="947" height="398" alt="Screenshot 2026-12-20 183701" src="https://github.com/user-attachments/assets/4deda28e-7edd-41e9-b80f-a2141189b5b6" />
+
+
+---
+
+
 ## Table of Contents
 
 1. [Problem Statement](#1-problem-statement)
@@ -30,12 +68,10 @@
 12. [Offline Grouping Evaluation](#12-offline-grouping-evaluation)
 13. [API Structure](#13-api-structure)
 14. [Design Decisions](#14-design-decisions)
-15. [Screenshots and Demonstration](#15-screenshots-and-demonstration)
-16. [Operating System and Development Environment](#16-operating-system-and-development-environment)
-17. [AI Tool Usage](#17-ai-tool-usage)
-18. [Assumptions and Limitations](#18-assumptions-and-limitations)
-19. [Repository Information](#19-repository-information)
-20. [Final Note](#20-final-note)
+15. [Operating System and Development Environment](#16-operating-system-and-development-environment)
+16. [AI Tool Usage](#17-ai-tool-usage)
+17. [Assumptions and Limitations](#18-assumptions-and-limitations)
+18. [Final Note](#20-final-note)
 
 ---
 
@@ -674,47 +710,9 @@ It also explains selected approaches, rejected alternatives, trade-offs, and ava
 
 ---
 
-## 15. Screenshots and Demonstration
-
-The application can be demonstrated using the following workflow:
-
-1. Open the dashboard.
-2. Import the first weekly report file.
-3. Display the resulting issues and statuses.
-4. Import the second weekly report file without resetting.
-5. Display updated statuses and statistics.
-6. Open an individual issue.
-7. Inspect its associated reports and stack trace.
-8. Show import history.
-
-Additional screenshots can be added below.
-
-### Dashboard
-
-<img width="947" height="410" alt="Screenshot 2026-12-20 183649" src="https://github.com/user-attachments/assets/ba46cf9c-4c17-449a-a575-dee8e04da8d4" />
 
 
-### Weekly Import
-
-<img width="936" height="401" alt="Screenshot 2026-12-20 183739" src="https://github.com/user-attachments/assets/ffe5bf5f-59d8-42d0-a713-c46dce74910d" />
-
-
-
-### Issue Details
-
-<img width="948" height="404" alt="Screenshot 2026-12-20 183718" src="https://github.com/user-attachments/assets/5d98dd1a-575f-407d-bdd2-42dc4947696d" />
-
-### Import History
-
-<img width="947" height="398" alt="Screenshot 2026-12-20 183701" src="https://github.com/user-attachments/assets/4deda28e-7edd-41e9-b80f-a2141189b5b6" />
-
-
-
-Recording instructions: [`docs/SCREEN_RECORDING_GUIDE.md`](./docs/SCREEN_RECORDING_GUIDE.md)
-
----
-
-## 16. Operating System and Development Environment
+## 15. Operating System and Development Environment
 
 Development environment:
 
@@ -729,7 +727,7 @@ Development environment:
 
 ---
 
-## 17. AI Tool Usage
+## 16. AI Tool Usage
 
 AI assistance was used during development for:
 
@@ -743,7 +741,7 @@ The final implementation and its behaviour should be evaluated through the submi
 
 ---
 
-## 18. Assumptions and Limitations
+## 17. Assumptions and Limitations
 
 - Input files follow the specified crash report format.
 - Report IDs are used to identify duplicate reports.
@@ -758,7 +756,7 @@ The final implementation and its behaviour should be evaluated through the submi
 
 
 
-## 20. Final Note
+## 18. Final Note
 
 CrashScope transforms large collections of raw crash reports into structured issues that developers can investigate and prioritise.
 
